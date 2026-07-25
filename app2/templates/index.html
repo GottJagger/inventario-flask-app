@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Lista de SKU</title>
+</head>
+<body>
+    <h1>Generador de Lista de SKU</h1>
+    <form id="skuForm">
+        <div id="skuInputs">
+            <div>
+                <label for="skuInput">SKU:</label>
+                <input type="text" name="sku" class="skuInput">
+            </div>
+        </div>
+        <button type="button" onclick="agregarCampoSKU()">Agregar SKU</button>
+        <button type="submit">Generar Lista</button>
+    </form>
+
+    <script>
+        function agregarCampoSKU() {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <div>
+                    <label for="skuInput">SKU:</label>
+                    <input type="text" name="sku" class="skuInput">
+                </div>`;
+            document.getElementById('skuInputs').appendChild(div);
+        }
+    </script>
+</body>
+</html>
